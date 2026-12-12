@@ -6,30 +6,30 @@ ExaMind is a web-based educational platform designed to make examination prepara
 
 Developed as part of **Rack IT Up 2026**, ExaMind aims to help students move beyond conventional examination practice by focusing on performance analysis, topic-wise weakness identification, mistake analysis, targeted practice, and learning progress.
 
-> **Don't just know your score. Understand your performance.**
+> Don't just know your score. Understand your performance.
 
 ---
 
 ## 🌐 Our Platform
 
-ExaMind is primarily a web-based educational platform. It provides students with a central place to access learning resources and examination-preparation features.
+ExaMind is primarily a web-based educational platform that provides students with a centralized environment for examination preparation, learning resources, and performance analysis.
 
 **Official Website:** https://examind.odoo.com
 
-The website is hosted on **Odoo**, which manages the platform's hosting, backend infrastructure, and associated website services.
+The website is hosted on **Odoo**, which provides the hosting environment and associated website and backend services.
 
 ### Key Educational Features
 
 - **Mock Tests:** Practice examinations to evaluate preparation and performance.
 - **Previous Year Question (PYQ) Analysis:** Use previous examination questions as part of preparation and performance evaluation.
 - **Topic-wise Performance Analysis:** Understand performance across different subjects and topics.
-- **Weakness Identification:** Identify areas that may require additional attention.
+- **Weakness Identification:** Identify areas that require additional attention.
 - **Mistake Analysis:** Review mistakes and understand where improvement is needed.
 - **Personalized Practice:** Support focused learning through targeted quizzes and practice activities.
 - **Learning Progress:** Keep track of learning activity and progress.
 - **Structured Learning Resources:** Access learning content organized into Basic, Intermediate, and Advanced levels.
 
-These features represent the educational objectives and functionality of the ExaMind platform.
+These features reflect the educational objectives and functionality of the ExaMind platform.
 
 ---
 
@@ -59,34 +59,38 @@ The application uses **Android WebView** to display the Odoo-hosted ExaMind webs
 - Cache management
 - Exit confirmation
 
-The Android application acts as a mobile access layer for the main ExaMind platform. The educational platform and its backend services remain hosted separately on Odoo.
+The Android application acts as a mobile access layer for the main ExaMind platform. The educational platform and its associated backend services remain hosted separately on Odoo.
 
 ---
 
 ## 🏗️ Project Architecture
 
-ExaMind consists of two connected parts:
+ExaMind consists of two connected components:
 
 ### 1. Web Platform
+
 The primary educational platform, hosted on Odoo. It provides the website interface, learning resources, and examination-preparation functionality.
 
 ### 2. Android Application
-A companion Android application that loads the web platform through WebView and provides mobile-specific integrations.
+
+A companion Android application that loads the web platform through Android WebView and provides additional mobile-specific integrations.
+
+### Architecture Overview
 
 ```text
-                  ExaMind
-                     |
-          +----------+----------+
-          |                     |
-     Web Platform          Android App
-          |                     |
-        Odoo                WebView
-          |                     |
-    Website & Backend     Android Features
-          |                     |
-          +----------+----------+
-                     |
-              Student Access
+                    ExaMind
+                       |
+           +-----------+-----------+
+           |                       |
+      Web Platform            Android App
+           |                       |
+          Odoo                   WebView
+           |                       |
+    Website & Backend       Android Features
+           |                       |
+           +-----------+-----------+
+                       |
+                 Student Access
 ```
 
 ### Repository Scope
@@ -94,6 +98,8 @@ A companion Android application that loads the web platform through WebView and 
 **Important:** This GitHub repository contains the Android application source code and its associated configuration files.
 
 It does not contain the complete ExaMind website, Odoo configuration, or backend implementation. Those components are hosted and managed separately through Odoo.
+
+The Android application connects to the existing hosted platform rather than independently implementing the complete educational system.
 
 ---
 
@@ -154,9 +160,9 @@ git clone https://github.com/global6galliance-pixel/examind-app.git
 
 ### Website Access
 
-The main ExaMind platform can also be accessed directly through a web browser:
+The main ExaMind platform can also be accessed directly through any supported web browser:
 
-https://examind.odoo.com
+**https://examind.odoo.com**
 
 ---
 
