@@ -6,13 +6,15 @@ ExaMind is a web-based educational platform designed to make examination prepara
 
 Developed as part of **Rack IT Up 2026**, ExaMind aims to help students move beyond conventional examination practice by focusing on performance analysis, topic-wise weakness identification, mistake analysis, targeted practice, and learning progress.
 
+With the introduction of dedicated **PYQ and Micro Quizzes pages in Version 2.0**, the platform further enhances students' examination preparation through structured question practice and short, focused assessments.
+
 > Don't just know your score. Understand your performance.
 
 ---
 
 ## 🌐 Our Platform
 
-ExaMind is primarily a web-based educational platform that provides students with a centralized environment for examination preparation, learning resources, and performance analysis.
+ExaMind is primarily a web-based educational platform that provides students with a centralized environment for examination preparation, learning resources, question practice, and performance analysis.
 
 **Official Website:** https://examind.odoo.com
 
@@ -21,7 +23,8 @@ The website is hosted on **Odoo**, which provides the hosting environment and as
 ### Key Educational Features
 
 - **Mock Tests:** Practice examinations to evaluate preparation and performance.
-- **Previous Year Question (PYQ) Analysis:** Use previous examination questions as part of preparation and performance evaluation.
+- **Dedicated PYQ Page (New in V2):** Access previous-year questions through a dedicated page to practice examination-oriented questions and become familiar with previous examination patterns.
+- **Micro Quizzes Page (New in V2):** Attempt short, focused quizzes designed to test conceptual understanding, reinforce learning, and support quick revision.
 - **Topic-wise Performance Analysis:** Understand performance across different subjects and topics.
 - **Weakness Identification:** Identify areas that require additional attention.
 - **Mistake Analysis:** Review mistakes and understand where improvement is needed.
@@ -30,6 +33,22 @@ The website is hosted on **Odoo**, which provides the hosting environment and as
 - **Structured Learning Resources:** Access learning content organized into Basic, Intermediate, and Advanced levels.
 
 These features reflect the educational objectives and functionality of the ExaMind platform.
+
+---
+
+## 🆕 What's New in Version 2.0?
+
+The V2 update introduces two dedicated learning and practice sections to make examination preparation more accessible and effective.
+
+### 1. PYQ Page
+
+A dedicated Previous Year Questions page that allows students to access and practice previous examination questions. It helps students understand question patterns and strengthen their exam preparation.
+
+### 2. Micro Quizzes Page
+
+A dedicated Micro Quizzes page that provides short, topic-focused assessments. Students can quickly test their understanding, revise concepts, and improve their preparation through smaller practice sessions.
+
+**V2 focuses on making question practice and quick assessments more structured by providing separate sections within the ExaMind platform.**
 
 ---
 
@@ -69,7 +88,7 @@ ExaMind consists of two connected components:
 
 ### 1. Web Platform
 
-The primary educational platform, hosted on Odoo. It provides the website interface, learning resources, and examination-preparation functionality.
+The primary educational platform, hosted on Odoo. It provides the website interface, learning resources, mock tests, dedicated PYQ and Micro Quizzes pages, and examination-preparation functionality.
 
 ### 2. Android Application
 
@@ -172,7 +191,7 @@ Our vision is to make examination preparation more intelligent, accessible, and 
 
 Instead of focusing only on examination scores, ExaMind aims to help students understand their performance, recognize their strengths, identify areas for improvement, and practice more effectively.
 
-By combining a web-based educational platform with a dedicated Android application, ExaMind makes its learning environment accessible across devices.
+By combining mock tests, previous-year questions, micro quizzes, performance analysis, and structured learning resources with a dedicated Android application, ExaMind makes its learning environment more comprehensive and accessible across devices.
 
 ---
 
@@ -180,6 +199,7 @@ By combining a web-based educational platform with a dedicated Android applicati
 
 **Project:** ExaMind  
 **Event:** Rack IT Up 2026  
+**Release:** Version 2.0 – Semifinal Update  
 **Platform:** Web and Android  
 **Website:** https://examind.odoo.com  
 **GitHub Repository:** https://github.com/global6galliance-pixel/examind-app
